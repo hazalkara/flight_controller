@@ -1,13 +1,13 @@
 # LOTUS — Yerli Uçuş Kontrol Kartı ve Uçuş Yazılımı
 
 > 🏆 **TEKNOFEST 2022** — TÜBİTAK 7. Uluslararası İHA Yarışması · **Döner Kanat Yerlilik İkincilik Ödülü** (LOTUS UAV takımı)
-> 🏆 **TEKNOFEST 2021** — TÜBİTAK 6. Uluslararası İHA Yarışması · **Döner Kanat Yerlilik İkincilik Ödülü** (HUMA AR-GE İHA takımı)
+> 🏆 **TEKNOFEST 2021** — TÜBİTAK 6. Uluslararası İHA Yarışması · **Döner Kanat Yerlilik İkincilik Ödülü** (ATAKUŞ İHA takımı)
 
 ## Proje Hakkında
 
 2020–2022 yılları arasında yürütülen bu projede, quad ve hekza konfigürasyonlu döner kanatlı İHA'ları sürebilecek STM32 tabanlı uçuş kontrol kartları üretilmiş ve bu kartlara ekibimizce geliştirilen uçuş yazılımı entegre edilmiştir. Sensör sürücüleri, kumanda haberleşmesi, duruş kontrolü ve motor sürme katmanlarının tamamı proje kapsamında geliştirilmiştir.
 
-Çalışmanın ilk sürümü, TEKNOFEST 2021 kapsamında düzenlenen TÜBİTAK 6. Uluslararası İHA Yarışması'nda **HUMA AR-GE İHA** takımıyla kullanılmıştır. Aynı altyapı geliştirilmeye devam edilerek TEKNOFEST 2022'deki 7. Uluslararası İHA Yarışması'nda **LOTUS UAV** takımıyla uçurulmuştur. İki takım da döner kanat kategorisinde **Yerlilik İkincilik Ödülü**'ne layık görülmüştür.
+Çalışmanın ilk sürümü, TEKNOFEST 2021 kapsamında düzenlenen TÜBİTAK 6. Uluslararası İHA Yarışması'nda **ATAKUŞ İHA** takımıyla kullanılmıştır. Aynı altyapı geliştirilmeye devam edilerek TEKNOFEST 2022'deki 7. Uluslararası İHA Yarışması'nda **LOTUS UAV** takımıyla uçurulmuştur. İki takım da döner kanat kategorisinde **Yerlilik İkincilik Ödülü**'ne layık görülmüştür.
 
 <p align="center">
   <img src="docs/images/lotus_iha.jpg" width="52%" alt="İHA platformu">
