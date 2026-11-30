@@ -3,16 +3,17 @@
 > 🏆 **TEKNOFEST 2022** — Döner Kanatlı İHA Yarışması · **Yerlilik 2.liği Ödülü** (LOTUS)
 > 🏆 **TEKNOFEST 2021** — Döner Kanatlı İHA Yarışması · **Yerlilik 2.liği Ödülü** (HUMA)
 
-<!-- TODO: yarışma / uçuş fotoğrafı
-<p align="center"><img src="docs/images/lotus.jpg" width="720" alt="LOTUS"></p>
--->
-
 ## Proje Hakkında
 
 2020–2022 yılları arasında yürütülen bu projede, quad ve hekza konfigürasyonlu döner kanatlı İHA'ları sürebilecek STM32 tabanlı uçuş kontrol kartları üretilmiş ve bu kartlara ekibimizce geliştirilen uçuş yazılımı entegre edilmiştir. Sensör sürücüleri, kumanda haberleşmesi, duruş kontrolü ve motor sürme katmanlarının tamamı proje kapsamında geliştirilmiştir.
 
 Çalışmanın ilk sürümü TEKNOFEST 2021 Döner Kanat yarışmasında **HUMA** aracı ile kullanılmıştır. Aynı altyapı geliştirilmeye devam edilerek TEKNOFEST 2022'de **LOTUS** aracında uçurulmuştur. İki araç da yarışmalarda **Yerlilik 2.liği** ödülüne layık görülmüştür.
 
+<p align="center">
+  <img src="docs/images/lotus_iha.jpg" width="52%" alt="İHA platformu">
+  <img src="docs/images/lotus_ucus.jpg" width="26%" alt="Uçuş testi">
+</p>
+<p align="center"><i>İHA platformu (solda) ve uçuş testi (sağda)</i></p>
 
 ## Yazılımın Kapsamı
 
@@ -73,6 +74,12 @@ Arm tamamlandığında o anki IMU açıları sıfır noktası olarak kaydedilir,
 | Kumanda alıcısı | SBUS çıkışlı alıcı | USART1 RX @ 100 kbaud 8E2 + DMA |
 | Telemetri | Yer istasyonu haberleşme hattı | USART2 @ 57600 baud + DMA |
 | İtki sistemi | 4 × ESC + fırçasız motor, X konfigürasyon | TIM3 PWM @ 50 Hz |
+
+<p align="center">
+  <img src="docs/images/kontrol_karti_ust.png" width="38%" alt="Uçuş kontrol kartı üstten görünüm">
+  <img src="docs/images/kontrol_karti_3b.png" width="42%" alt="Uçuş kontrol kartı 3B görünüm">
+</p>
+<p align="center"><i>Uçuş kontrol kartı: üstten görünüm (solda) ve 3B görünüm (sağda)</i></p>
 
 <details>
 <summary><b>Pin haritası</b></summary>
